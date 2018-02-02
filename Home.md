@@ -1,1 +1,37 @@
-Welcome to the swarmA wiki!
+# Welcome to the swarmA wiki!
+
+This project provides the ability to manage multiple Docker Swarm clusters with a central management tool. Unlike Docker Enterprise, Kubernates, or Openshift, which are centralized Container platforms for a single cluster, swarmA attempts to be a solution for those who want to remotely deploy smaller satellite clusters on IoT (Internet of Things) devices.
+
+## Architecture of this project:
+HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Swarm module <-> Docker Swarm clusters
+
+## Core Features currently being worked on:
+- Dynamic inventory
+    - add and remove clusters/nodes
+    - store cluster information: 
+        - roles: manager, worker, inactive(not in any Swarm cluster)
+        - status: active/inactive, locked, down, some basic health info
+        - tokens: manager/worker join-token, manager remote_addrs, unlock token
+     - import inventory: CSV, etc.
+- Docker environment setup
+- get information from nodes/clusters (docker.swarm.info or docker node ls)
+- initialize Swarm: 
+    - user/ansible provided advertise_addr (always eth0 on GCE?) 
+    - best effort determination of advertise_addr
+- add/remove master/worker nodes
+- promote/demote nodes
+- lock/unlock nodes
+- create/remove network (overlay)
+- Application deployment
+    - run/start/stop containers
+    - run/start/stop services
+    - scale, update
+
+## Future goals:
+- registry deployment
+- authentication:
+    - htpasswd, LDAP, AD, SSO
+- Monitoring
+    - determining KPIs
+    - health status
+    - real time/historical data
