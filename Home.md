@@ -2,6 +2,12 @@
 
 This project provides the ability to manage multiple Docker Swarm clusters with a central management tool. Unlike Docker Enterprise, Kubernates, or Openshift, which are centralized Container platforms for a single cluster, swarmA attempts to be a solution for those who want to remotely deploy smaller satellite clusters on IoT (Internet of Things) devices.
 
+## Current status
+```
+Not ready
+```
+The project is at early experimental stage. The section will be updated once it is usable.
+
 ## Architecture of this project:
 HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Swarm module <-> Docker Swarm clusters
 
