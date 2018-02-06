@@ -15,11 +15,11 @@ HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Sw
 - [ ] Dynamic inventory
     - [ ] add and remove clusters/nodes
     - [ ] store cluster information: 
-        - [ ] roles: manager, worker, inactive(not in any Swarm cluster)
+        - [x] roles: manager, worker, inactive(not in any Swarm cluster)
         - [ ] status: active/inactive, locked, down, some basic health info
         - [ ] tokens: manager/worker join-token, manager remote_addrs, unlock token
      - [ ] import inventory: CSV, etc.
-- [ ] Docker environment setup
+- [x] Docker environment setup
 - [ ] get information from nodes/clusters (docker.swarm.info or docker node ls)
 - [ ] initialize Swarm: 
     - [ ] user/ansible provided advertise_addr (always eth0 on GCE?) 
