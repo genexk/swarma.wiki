@@ -41,3 +41,5 @@ HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Sw
     - [ ] determining KPIs
     - [ ] health status
     - [ ] real time/historical data
+
+***
