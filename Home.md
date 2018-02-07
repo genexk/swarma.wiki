@@ -13,6 +13,7 @@ HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Sw
 
 ## Core Features currently being worked on:
 - [ ] WebUI
+- [ ] simple logging
 - [ ] Dynamic inventory
     - [ ] add and remove clusters/nodes
     - [ ] store cluster information: 
