@@ -12,6 +12,7 @@ The project is at early experimental stage. The section will be updated once it 
 HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Swarm module <-> Docker Swarm clusters
 
 ## Core Features currently being worked on:
+- [ ] WebUI
 - [ ] Dynamic inventory
     - [ ] add and remove clusters/nodes
     - [ ] store cluster information: 
@@ -20,11 +21,11 @@ HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Sw
         - [ ] tokens: manager/worker join-token, manager remote_addrs, unlock token
      - [ ] import inventory: CSV, etc.
 - [x] Docker environment setup
-- [ ] get information from nodes/clusters (docker.swarm.info or docker node ls)
-- [ ] initialize Swarm: 
-    - [ ] user/ansible provided advertise_addr (always eth0 on GCE?) 
-    - [ ] best effort determination of advertise_addr
-- [ ] add/remove master/worker nodes
+- [x] get information from nodes/clusters (docker.swarm.info or docker node ls)
+- [x] initialize Swarm: 
+    - [x] user/ansible provided advertise_addr (always eth0 on GCE?) 
+    - [x] best effort determination of advertise_addr
+- [x] add/remove master/worker nodes
 - [ ] promote/demote nodes
 - [ ] lock/unlock nodes
 - [ ] create/remove network (overlay)
