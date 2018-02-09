@@ -36,6 +36,7 @@ HTML/Javascript front end <-> API/Django REST framework <-> Ansible Playbooks/Sw
     - [ ] scale, update
 
 ## Future goals:
+- [ ] Git integration
 - [ ] registry deployment
 - [ ] authentication:
     - [ ] htpasswd, LDAP, AD, SSO
